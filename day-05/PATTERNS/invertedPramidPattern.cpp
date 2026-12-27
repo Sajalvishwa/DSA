@@ -4,16 +4,30 @@ using namespace std;
 int main () {
     int n=8;
 
+    // Pattern:
+    //         *
+    //        **
+    //       ***
+    //      ****
+    //     *****
+    //    ******
+    //   *******
+    //  ********
+
     for(int i=1; i<=n; i++){
-        //spaces
+
+        // Spaces decrease in every row
         for(int j=1; j<=n-i+1; j++){
             cout<<" ";
         }
-        //stars
+
+        // Stars increase in every row
         for(int j=1; j<=i; j++){
             cout<<"*";
         }
+
         cout<<endl;
     }
+
     return 0;
 }
